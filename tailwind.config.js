@@ -1,0 +1,34 @@
+// export default {
+//   content: [
+//     "./index.html",
+//     "./src/**/*.{js,jsx}"
+//   ],
+//   theme: {
+//     extend: {},
+//   },
+//   plugins: [],
+// };
+
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,jsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        dark: {
+          100: "#1a1a1a",
+          200: "#1f1f1f",
+          300: "#2d2d2d",
+          400: "#3d3d3d",
+        },
+        purple: "#8B5CF6",
+        pink: "#EC4899",
+        blue: "#3B82F6",
+      },
+    },
+  },
+  plugins: [],
+};
